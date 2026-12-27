@@ -1,0 +1,10 @@
+{
+  "version": 4,
+  "updatedAt": "2026-12-27",
+  "docs": {
+    "privacy": "docs/privacy.md",
+    "terms": "docs/terms.md",
+    "ai-service": "docs/ai-service.md",
+    "sdk-guide": "docs/sdk-guide.md"
+  }
+}

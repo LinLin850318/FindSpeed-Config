@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "description": "FindSpeed 软件生态源：Gitee / GitHub 仅做功能联动与数据共享",
+  "sources": [
+    {"platform": "github", "owner": "LinLin850318", "repo": "noticeflow"},
+    {"platform": "gitee", "owner": "LinLin850318", "repo": "noticeflow"}
+  ]
+}

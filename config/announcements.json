@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "ok": true,
+  "items": [
+    {
+      "id": "findspeed-3.17.1",
+      "title": "FindSpeed 3.17.1 已发布",
+      "body": "修复启动闪退与界面残留问题，全新改版关于页与固定胶囊底栏；协议和接入文档已支持应用内在线同步。",
+      "url": "https://github.com/LinLin850318/noticeflow/releases",
+      "urlLabel": "查看更新",
+      "level": "info",
+      "dismissible": true
+    }
+  ]
+}

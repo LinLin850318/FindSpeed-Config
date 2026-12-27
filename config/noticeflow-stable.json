@@ -1,0 +1,9 @@
+{
+  "latestVersion": "3.17.1",
+  "describe": "修复启动闪退与界面残留，首页公告及协议文档支持在线同步，改版关于页与底栏。",
+  "way": true,
+  "force": false,
+  "downloadUrl": "https://github.com/LinLin850318/FindSpeed-Config/releases/download/v3.17.1/FindSpeed-3.17.1.apk",
+  "versionType": "release",
+  "versionCode": 451
+}

@@ -3,9 +3,9 @@
   "ok": true,
   "items": [
     {
-      "id": "findspeed-3.18.0",
-      "title": "FindSpeed 3.18.0 已发布",
-      "body": "首页 UI 重构与机型主卡重绘；机型图接入云端实时配置，首次启动自动下载本机真实产品图并按索引版本自动更新。",
+      "id": "findspeed-3.19.0",
+      "title": "FindSpeed 3.19.0 已发布",
+      "body": "机型图内置索引 + 识别失败回退原图；标题截断修复；换页动效与底栏对齐工具箱；账号体系接入 MoYun 账号库（邮箱通用、强制登录、统计按应用分开）。",
       "url": "https://github.com/LinLin850318/FindSpeed-Config/releases",
       "urlLabel": "查看更新",
       "level": "info",

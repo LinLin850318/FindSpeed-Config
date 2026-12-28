@@ -3,9 +3,9 @@
   "ok": true,
   "items": [
     {
-      "id": "findspeed-3.17.2",
-      "title": "FindSpeed 3.17.2 已发布",
-      "body": "修复字体资源解包异常导致的切页或滑动闪退，提升启动和页面切换稳定性。",
+      "id": "findspeed-3.18.0",
+      "title": "FindSpeed 3.18.0 已发布",
+      "body": "首页 UI 重构与机型主卡重绘；机型图接入云端实时配置，首次启动自动下载本机真实产品图并按索引版本自动更新。",
       "url": "https://github.com/LinLin850318/FindSpeed-Config/releases",
       "urlLabel": "查看更新",
       "level": "info",

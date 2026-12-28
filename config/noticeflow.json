@@ -1,9 +1,9 @@
 {
-  "latestVersion": "3.17.2",
-  "describe": "修复字体资源解包异常导致的切页或滑动闪退，提升启动和页面切换稳定性。",
+  "latestVersion": "3.18.0",
+  "describe": "首页 UI 重构与机型主卡重绘；机型图接入云端实时配置，首次启动自动下载本机真实产品图并按索引版本自动更新。",
   "way": true,
   "force": false,
-  "downloadUrl": "https://github.com/LinLin850318/FindSpeed-Config/releases/download/v3.17.2/FindSpeed-3.17.2.apk",
+  "downloadUrl": "https://github.com/LinLin850318/FindSpeed-Config/releases/download/v3.18.0/FindSpeed-3.18.0.apk",
   "versionType": "release",
-  "versionCode": 452
+  "versionCode": 453
 }

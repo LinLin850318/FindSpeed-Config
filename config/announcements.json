@@ -3,9 +3,9 @@
   "ok": true,
   "items": [
     {
-      "id": "findspeed-3.19.1",
-      "title": "FindSpeed 3.19.1 已发布",
-      "body": "登录改为本地先放行、云端后台对账，弱网不再卡在登录页；机型图识别失败回退应用内原图，标题截断修复，底栏与换页动效对齐工具箱。",
+      "id": "findspeed-3.19.2",
+      "title": "FindSpeed 3.19.2 已发布",
+      "body": "修复公告卡片与顶栏叠字：顶栏改为实色，公告卡改为固定整行版式，滚动时不再互相压字。",
       "url": "https://github.com/LinLin850318/FindSpeed-Config/releases",
       "urlLabel": "查看更新",
       "level": "info",

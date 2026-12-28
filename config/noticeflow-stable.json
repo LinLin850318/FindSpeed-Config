@@ -1,9 +1,9 @@
 {
-  "latestVersion": "3.19.0",
+  "latestVersion": "3.19.1",
   "describe": "首页 UI 重构与机型主卡重绘；机型图接入云端实时配置，首次启动自动下载本机真实产品图并按索引版本自动更新。",
   "way": true,
   "force": false,
-  "downloadUrl": "https://github.com/LinLin850318/FindSpeed-Config/releases/download/v3.19.0/FindSpeed-3.19.0.apk",
+  "downloadUrl": "https://github.com/LinLin850318/FindSpeed-Config/releases/download/v3.19.1/FindSpeed-3.19.1.apk",
   "versionType": "release",
   "versionCode": 453
 }

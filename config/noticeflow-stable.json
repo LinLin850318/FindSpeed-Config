@@ -1,9 +1,9 @@
 {
-  "latestVersion": "3.19.2",
-  "describe": "首页 UI 重构与机型主卡重绘；机型图接入云端实时配置，首次启动自动下载本机真实产品图并按索引版本自动更新。",
-  "way": true,
+  "latestVersion": "1.0.0",
+  "describe": "1.0.0 全量重构：首页 / 功能 / 设置三页，关于页改为点首页机型图进入；账号统一为 FindSpeed 账号并走统一登录 SDK；通知走统一推送 SDK，其余能力模块化 SDK；底栏为胶囊底栏，图标为白底蓝色液态球。",
+  "way": false,
   "force": false,
-  "downloadUrl": "https://github.com/LinLin850318/FindSpeed-Config/releases/download/v3.19.2/FindSpeed-3.19.2.apk",
+  "downloadUrl": "",
   "versionType": "release",
-  "versionCode": 453
+  "versionCode": 1000000
 }
